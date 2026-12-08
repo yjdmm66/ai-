@@ -1,0 +1,61 @@
+{
+  "scope": "archived development images; annotations used only for evaluation",
+  "cases": [
+    {
+      "seed": "7083",
+      "before": {
+        "coverage": 0.86954,
+        "precision": 0.98813,
+        "outside_annotation_pixels": 401
+      },
+      "after": {
+        "coverage": 0.97232,
+        "precision": 0.98937,
+        "outside_annotation_pixels": 401
+      },
+      "ms": [
+        356.13,
+        238.25,
+        213.29
+      ],
+      "status": "recolored",
+      "outside_inferred_region": 0,
+      "added_ms": 356.13,
+      "over_budget": null
+    },
+    {
+      "seed": "8129",
+      "before": {
+        "coverage": 0.94263,
+        "precision": 0.99813,
+        "outside_annotation_pixels": 17
+      },
+      "after": {
+        "coverage": 0.99554,
+        "precision": 0.99823,
+        "outside_annotation_pixels": 17
+      },
+      "ms": [
+        187.89,
+        186.34,
+        188.89
+      ],
+      "status": "recolored",
+      "outside_inferred_region": 0,
+      "added_ms": 187.89,
+      "over_budget": null
+    }
+  ],
+  "controls": [
+    {
+      "file": "r0-text-60-7083.png",
+      "changed": 0,
+      "status": "no_confirmed_cup"
+    },
+    {
+      "file": "r0-text-60-8129.png",
+      "changed": 0,
+      "status": "no_confirmed_cup"
+    }
+  ]
+}

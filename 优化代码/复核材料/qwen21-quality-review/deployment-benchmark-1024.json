@@ -1,0 +1,635 @@
+{
+  "fast_warmup": [
+    {
+      "case": "teapot",
+      "seed": 42,
+      "status": 200,
+      "http_ms": 40152.04,
+      "stages_ms": {
+        "queue": 1.06,
+        "inference": 39437.802,
+        "png": 268.041,
+        "text": 427.305
+      },
+      "image_bytes": 2016538
+    },
+    {
+      "case": "poster",
+      "seed": 43,
+      "status": 200,
+      "http_ms": 1865.25,
+      "stages_ms": {
+        "queue": 0.648,
+        "inference": 1495.866,
+        "png": 269.314,
+        "text": 81.866
+      },
+      "image_bytes": 2034766
+    },
+    {
+      "case": "layout",
+      "seed": 44,
+      "status": 200,
+      "http_ms": 1899.09,
+      "stages_ms": {
+        "queue": 0.627,
+        "inference": 1548.427,
+        "png": 256.756,
+        "text": 82.369
+      },
+      "image_bytes": 1331826
+    }
+  ],
+  "base_warmup": {
+    "status": 200,
+    "http_ms": 34634.9,
+    "stages_ms": {
+      "queue": 0.225,
+      "inference": 34340.627,
+      "png": 274.887
+    },
+    "image_bytes": 2074606
+  },
+  "fast_1024": [
+    {
+      "summary": {
+        "concurrency": 1,
+        "requests": 12,
+        "successes": 12,
+        "at_most_2s": 12,
+        "wall_seconds": 21.567,
+        "images_per_second": 0.556,
+        "throughput_seconds_per_image": 1.797,
+        "p50_ms": 1856.22,
+        "p95_ms": 1902.05,
+        "max_ms": 1902.05
+      },
+      "responses": [
+        {
+          "case": "teapot",
+          "seed": 2100,
+          "status": 200,
+          "http_ms": 1612.95,
+          "stages_ms": {
+            "queue": 0.092,
+            "inference": 1263.481,
+            "png": 259.443,
+            "text": 72.119
+          },
+          "image_bytes": 1964241
+        },
+        {
+          "case": "poster",
+          "seed": 2101,
+          "status": 200,
+          "http_ms": 1852.97,
+          "stages_ms": {
+            "queue": 0.617,
+            "inference": 1486.287,
+            "png": 270.624,
+            "text": 76.878
+          },
+          "image_bytes": 2060404
+        },
+        {
+          "case": "layout",
+          "seed": 2102,
+          "status": 200,
+          "http_ms": 1889.78,
+          "stages_ms": {
+            "queue": 0.655,
+            "inference": 1542.884,
+            "png": 255.234,
+            "text": 78.788
+          },
+          "image_bytes": 1356443
+        },
+        {
+          "case": "teapot",
+          "seed": 2103,
+          "status": 200,
+          "http_ms": 1569.68,
+          "stages_ms": {
+            "queue": 0.092,
+            "inference": 1244.528,
+            "png": 237.796,
+            "text": 71.944
+          },
+          "image_bytes": 1730747
+        },
+        {
+          "case": "poster",
+          "seed": 2104,
+          "status": 200,
+          "http_ms": 1859.46,
+          "stages_ms": {
+            "queue": 0.093,
+            "inference": 1493.344,
+            "png": 268.104,
+            "text": 79.266
+          },
+          "image_bytes": 2001823
+        },
+        {
+          "case": "layout",
+          "seed": 2105,
+          "status": 200,
+          "http_ms": 1902.05,
+          "stages_ms": {
+            "queue": 0.595,
+            "inference": 1544.725,
+            "png": 258.777,
+            "text": 80.177
+          },
+          "image_bytes": 1346432
+        },
+        {
+          "case": "teapot",
+          "seed": 2106,
+          "status": 200,
+          "http_ms": 1593.57,
+          "stages_ms": {
+            "queue": 0.623,
+            "inference": 1242.661,
+            "png": 259.676,
+            "text": 72.31
+          },
+          "image_bytes": 2154607
+        },
+        {
+          "case": "poster",
+          "seed": 2107,
+          "status": 200,
+          "http_ms": 1862.73,
+          "stages_ms": {
+            "queue": 0.599,
+            "inference": 1498.594,
+            "png": 269.056,
+            "text": 76.815
+          },
+          "image_bytes": 2009860
+        },
+        {
+          "case": "layout",
+          "seed": 2108,
+          "status": 200,
+          "http_ms": 1892.34,
+          "stages_ms": {
+            "queue": 0.078,
+            "inference": 1541.247,
+            "png": 258.72,
+            "text": 78.871
+          },
+          "image_bytes": 1313785
+        },
+        {
+          "case": "teapot",
+          "seed": 2109,
+          "status": 200,
+          "http_ms": 1598.59,
+          "stages_ms": {
+            "queue": 0.1,
+            "inference": 1245.397,
+            "png": 260.979,
+            "text": 75.221
+          },
+          "image_bytes": 1973247
+        },
+        {
+          "case": "poster",
+          "seed": 2110,
+          "status": 200,
+          "http_ms": 1847.68,
+          "stages_ms": {
+            "queue": 0.637,
+            "inference": 1483.929,
+            "png": 268.301,
+            "text": 77.322
+          },
+          "image_bytes": 2051542
+        },
+        {
+          "case": "layout",
+          "seed": 2111,
+          "status": 200,
+          "http_ms": 1890.29,
+          "stages_ms": {
+            "queue": 0.097,
+            "inference": 1544.225,
+            "png": 254.286,
+            "text": 79.019
+          },
+          "image_bytes": 1387094
+        }
+      ]
+    },
+    {
+      "summary": {
+        "concurrency": 2,
+        "requests": 12,
+        "successes": 12,
+        "at_most_2s": 1,
+        "wall_seconds": 16.288,
+        "images_per_second": 0.737,
+        "throughput_seconds_per_image": 1.357,
+        "p50_ms": 2548.47,
+        "p95_ms": 3081.93,
+        "max_ms": 3081.93
+      },
+      "responses": [
+        {
+          "case": "teapot",
+          "seed": 2200,
+          "status": 200,
+          "http_ms": 1687.3,
+          "stages_ms": {
+            "queue": 0.094,
+            "inference": 1336.827,
+            "png": 259.435,
+            "text": 72.448
+          },
+          "image_bytes": 2071197
+        },
+        {
+          "case": "poster",
+          "seed": 2201,
+          "status": 200,
+          "http_ms": 3081.93,
+          "stages_ms": {
+            "queue": 874.872,
+            "inference": 1912.593,
+            "png": 274.616,
+            "text": 129.185
+          },
+          "image_bytes": 2001952
+        },
+        {
+          "case": "layout",
+          "seed": 2202,
+          "status": 200,
+          "http_ms": 2781.63,
+          "stages_ms": {
+            "queue": 548.506,
+            "inference": 1959.127,
+            "png": 256.797,
+            "text": 139.008
+          },
+          "image_bytes": 1355551
+        },
+        {
+          "case": "teapot",
+          "seed": 2203,
+          "status": 200,
+          "http_ms": 2551.51,
+          "stages_ms": {
+            "queue": 581.474,
+            "inference": 1682.956,
+            "png": 266.75,
+            "text": 117.506
+          },
+          "image_bytes": 1930654
+        },
+        {
+          "case": "poster",
+          "seed": 2204,
+          "status": 200,
+          "http_ms": 2536.32,
+          "stages_ms": {
+            "queue": 330.926,
+            "inference": 1916.909,
+            "png": 270.217,
+            "text": 182.829
+          },
+          "image_bytes": 2081806
+        },
+        {
+          "case": "layout",
+          "seed": 2205,
+          "status": 200,
+          "http_ms": 2788.38,
+          "stages_ms": {
+            "queue": 540.036,
+            "inference": 1967.223,
+            "png": 267.132,
+            "text": 136.024
+          },
+          "image_bytes": 1317475
+        },
+        {
+          "case": "teapot",
+          "seed": 2206,
+          "status": 200,
+          "http_ms": 2543.18,
+          "stages_ms": {
+            "queue": 590.696,
+            "inference": 1676.845,
+            "png": 257.644,
+            "text": 126.707
+          },
+          "image_bytes": 1972968
+        },
+        {
+          "case": "poster",
+          "seed": 2207,
+          "status": 200,
+          "http_ms": 2541.1,
+          "stages_ms": {
+            "queue": 322.105,
+            "inference": 1914.32,
+            "png": 278.078,
+            "text": 184.182
+          },
+          "image_bytes": 2064700
+        },
+        {
+          "case": "layout",
+          "seed": 2208,
+          "status": 200,
+          "http_ms": 2791.48,
+          "stages_ms": {
+            "queue": 554.484,
+            "inference": 1964.748,
+            "png": 259.95,
+            "text": 142.359
+          },
+          "image_bytes": 1331985
+        },
+        {
+          "case": "teapot",
+          "seed": 2209,
+          "status": 200,
+          "http_ms": 2545.42,
+          "stages_ms": {
+            "queue": 574.162,
+            "inference": 1680.464,
+            "png": 270.318,
+            "text": 124.535
+          },
+          "image_bytes": 1872805
+        },
+        {
+          "case": "poster",
+          "seed": 2210,
+          "status": 200,
+          "http_ms": 2539.44,
+          "stages_ms": {
+            "queue": 334.513,
+            "inference": 1919.714,
+            "png": 268.095,
+            "text": 184.737
+          },
+          "image_bytes": 2020328
+        },
+        {
+          "case": "layout",
+          "seed": 2211,
+          "status": 200,
+          "http_ms": 2680.84,
+          "stages_ms": {
+            "queue": 535.805,
+            "inference": 1868.851,
+            "png": 262.172,
+            "text": 144.01
+          },
+          "image_bytes": 1354838
+        }
+      ]
+    },
+    {
+      "summary": {
+        "concurrency": 4,
+        "requests": 16,
+        "successes": 16,
+        "at_most_2s": 1,
+        "wall_seconds": 21.386,
+        "images_per_second": 0.748,
+        "throughput_seconds_per_image": 1.337,
+        "p50_ms": 5287.73,
+        "p95_ms": 5712.91,
+        "max_ms": 5712.91
+      },
+      "responses": [
+        {
+          "case": "teapot",
+          "seed": 2400,
+          "status": 200,
+          "http_ms": 1772.63,
+          "stages_ms": {
+            "queue": 0.744,
+            "inference": 1403.652,
+            "png": 265.48,
+            "text": 82.184
+          },
+          "image_bytes": 1962444
+        },
+        {
+          "case": "poster",
+          "seed": 2401,
+          "status": 200,
+          "http_ms": 3146.68,
+          "stages_ms": {
+            "queue": 939.066,
+            "inference": 1913.646,
+            "png": 272.146,
+            "text": 145.608
+          },
+          "image_bytes": 1909676
+        },
+        {
+          "case": "layout",
+          "seed": 2402,
+          "status": 200,
+          "http_ms": 4560.4,
+          "stages_ms": {
+            "queue": 2324.842,
+            "inference": 1958.697,
+            "png": 261.669,
+            "text": 185.425
+          },
+          "image_bytes": 1349355
+        },
+        {
+          "case": "teapot",
+          "seed": 2403,
+          "status": 200,
+          "http_ms": 5712.91,
+          "stages_ms": {
+            "queue": 3755.531,
+            "inference": 1676.248,
+            "png": 260.943,
+            "text": 159.255
+          },
+          "image_bytes": 2054427
+        },
+        {
+          "case": "poster",
+          "seed": 2404,
+          "status": 200,
+          "http_ms": 5318.05,
+          "stages_ms": {
+            "queue": 3108.697,
+            "inference": 1910.199,
+            "png": 276.659,
+            "text": 146.857
+          },
+          "image_bytes": 2093972
+        },
+        {
+          "case": "layout",
+          "seed": 2405,
+          "status": 200,
+          "http_ms": 5342.97,
+          "stages_ms": {
+            "queue": 3112.831,
+            "inference": 1959.186,
+            "png": 258.041,
+            "text": 141.913
+          },
+          "image_bytes": 1351936
+        },
+        {
+          "case": "teapot",
+          "seed": 2406,
+          "status": 200,
+          "http_ms": 5098.7,
+          "stages_ms": {
+            "queue": 3136.674,
+            "inference": 1671.422,
+            "png": 270.083,
+            "text": 175.776
+          },
+          "image_bytes": 1961575
+        },
+        {
+          "case": "poster",
+          "seed": 2407,
+          "status": 200,
+          "http_ms": 5316.82,
+          "stages_ms": {
+            "queue": 3118.315,
+            "inference": 1907.73,
+            "png": 273.147,
+            "text": 136.945
+          },
+          "image_bytes": 2011937
+        },
+        {
+          "case": "layout",
+          "seed": 2408,
+          "status": 200,
+          "http_ms": 5337.19,
+          "stages_ms": {
+            "queue": 3097.384,
+            "inference": 1959.315,
+            "png": 266.485,
+            "text": 133.883
+          },
+          "image_bytes": 1353132
+        },
+        {
+          "case": "teapot",
+          "seed": 2409,
+          "status": 200,
+          "http_ms": 5104.3,
+          "stages_ms": {
+            "queue": 3135.638,
+            "inference": 1676.624,
+            "png": 270.523,
+            "text": 176.311
+          },
+          "image_bytes": 1944119
+        },
+        {
+          "case": "poster",
+          "seed": 2410,
+          "status": 200,
+          "http_ms": 5317.51,
+          "stages_ms": {
+            "queue": 3107.499,
+            "inference": 1913.879,
+            "png": 275.403,
+            "text": 130.053
+          },
+          "image_bytes": 2057383
+        },
+        {
+          "case": "layout",
+          "seed": 2411,
+          "status": 200,
+          "http_ms": 5337.19,
+          "stages_ms": {
+            "queue": 3111.423,
+            "inference": 1955.715,
+            "png": 257.882,
+            "text": 141.087
+          },
+          "image_bytes": 1361257
+        },
+        {
+          "case": "teapot",
+          "seed": 2412,
+          "status": 200,
+          "http_ms": 5094.33,
+          "stages_ms": {
+            "queue": 3126.421,
+            "inference": 1673.997,
+            "png": 271.514,
+            "text": 175.849
+          },
+          "image_bytes": 2021088
+        },
+        {
+          "case": "poster",
+          "seed": 2413,
+          "status": 200,
+          "http_ms": 5296.07,
+          "stages_ms": {
+            "queue": 3102.461,
+            "inference": 1885.635,
+            "png": 283.748,
+            "text": 131.54
+          },
+          "image_bytes": 2082326
+        },
+        {
+          "case": "layout",
+          "seed": 2414,
+          "status": 200,
+          "http_ms": 5279.39,
+          "stages_ms": {
+            "queue": 3067.917,
+            "inference": 1935.968,
+            "png": 260.777,
+            "text": 136.999
+          },
+          "image_bytes": 1347990
+        },
+        {
+          "case": "teapot",
+          "seed": 2415,
+          "status": 200,
+          "http_ms": 4952.19,
+          "stages_ms": {
+            "queue": 3085.794,
+            "inference": 1585.936,
+            "png": 264.339,
+            "text": 175.834
+          },
+          "image_bytes": 1936334
+        }
+      ]
+    }
+  ],
+  "base_1024": {
+    "status": 200,
+    "http_ms": 22009.54,
+    "stages_ms": {
+      "queue": 0.082,
+      "inference": 21721.741,
+      "png": 266.41
+    },
+    "image_bytes": 2070723,
+    "exact_pixel_match_previous_base40": false,
+    "mean_absolute_rgb_difference": 0.4649
+  }
+}

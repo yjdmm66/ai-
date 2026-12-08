@@ -1,0 +1,1165 @@
+{
+  "comparisons": [
+    {
+      "case": "tea",
+      "request": {
+        "prompt": "一张清晰的春季茶馆海报，顶部居中写「春日茶事」，下方写「一壶清香」。木桌上是浅青色陶瓷茶壶、两只杯子和几片绿茶叶，柔和窗光，背景自然留白。",
+        "size": "1024x1024",
+        "seed": 43
+      },
+      "dmd2": {
+        "file": "tea-dmd2.png",
+        "api_seconds": 1.937
+      },
+      "lightning4_archived": {
+        "file": "tea-lightning4.png",
+        "pipeline_ms": 2817.605,
+        "png_ms": 272.302
+      },
+      "base40": {
+        "file": "tea-base40.png",
+        "api_seconds": 24.054
+      }
+    },
+    {
+      "case": "books",
+      "request": {
+        "prompt": "设计一张留白充足的中文书店海报。正上方居中大字「周末书市」，正下方居中小字「旧书新读」。中间一叠打开的书，桌上有一支铅笔。深墨色汉字、奶油色背景、自然窗光。画面只出现指定的两行字。",
+        "size": "1024x1024",
+        "seed": 44
+      },
+      "dmd2": {
+        "file": "books-dmd2.png",
+        "api_seconds": 1.795
+      },
+      "lightning4_archived": {
+        "file": "books-lightning4.png",
+        "pipeline_ms": 3009.848,
+        "png_ms": 269.95
+      },
+      "base40": {
+        "file": "books-base40.png",
+        "api_seconds": 21.686
+      }
+    },
+    {
+      "case": "cafe",
+      "request": {
+        "prompt": "竖排陈列的复古咖啡店宣传海报。顶部用醒目的黑色中文写「晨间咖啡」，底部用红色印刷体写「每日 08:30」。中间是白瓷杯里的黑咖啡和一只牛角面包。只出现这两行字。",
+        "size": "1024x1024",
+        "seed": 45
+      },
+      "dmd2": {
+        "file": "cafe-dmd2.png",
+        "api_seconds": 1.844
+      },
+      "lightning4_archived": {
+        "file": "cafe-lightning4.png",
+        "pipeline_ms": 3088.536,
+        "png_ms": 271.089
+      },
+      "base40": {
+        "file": "cafe-base40.png",
+        "api_seconds": 22.33
+      }
+    }
+  ],
+  "archived_lightning_load": {
+    "offered_images_per_minute": 30,
+    "summary": {
+      "scheduled": 60,
+      "seconds_including_drain": 144.7874954299914,
+      "outcomes": {
+        "ok": 60
+      },
+      "successful_images_per_minute": 24.864025648821972,
+      "http_ms": {
+        "p50": 15037.537379990681,
+        "p95": 26142.304610009887
+      },
+      "queue_ms": {
+        "p50": 11767.5735,
+        "p95": 22802.747
+      },
+      "pipeline_ms": {
+        "p50": 3153.5065000000004,
+        "p95": 3289.326
+      },
+      "png_ms": {
+        "p50": 268.7115,
+        "p95": 300.18
+      },
+      "response_ms_from_submit": {
+        "p50": 15088.463374995627,
+        "p95": 26205.75899000687
+      }
+    },
+    "samples": [
+      {
+        "case": "tea",
+        "seed": 43,
+        "status": "ok",
+        "http_ms": 3192.810519991326,
+        "pipeline_ms": 2862.9080000000004,
+        "inference_ms": 2763.425,
+        "text_ms": 99.483,
+        "queue_ms": 1.686,
+        "png_ms": 300.18,
+        "response_ms_from_submit": 3259.9061700020684
+      },
+      {
+        "case": "books",
+        "seed": 44,
+        "status": "ok",
+        "http_ms": 3448.353319996386,
+        "pipeline_ms": 3022.552,
+        "inference_ms": 2849.464,
+        "text_ms": 173.088,
+        "queue_ms": 280.048,
+        "png_ms": 286.388,
+        "response_ms_from_submit": 3519.470850005746
+      },
+      {
+        "case": "cafe",
+        "seed": 45,
+        "status": "ok",
+        "http_ms": 3792.991459995392,
+        "pipeline_ms": 3105.14,
+        "inference_ms": 2953.314,
+        "text_ms": 151.826,
+        "queue_ms": 530.07,
+        "png_ms": 275.564,
+        "response_ms_from_submit": 3868.4035500045866
+      },
+      {
+        "case": "menu",
+        "seed": 46,
+        "status": "ok",
+        "http_ms": 4108.748189988546,
+        "pipeline_ms": 3110.31,
+        "inference_ms": 2913.997,
+        "text_ms": 196.313,
+        "queue_ms": 878.267,
+        "png_ms": 282.259,
+        "response_ms_from_submit": 4164.145130009274
+      },
+      {
+        "case": "fruit",
+        "seed": 47,
+        "status": "ok",
+        "http_ms": 4609.821859994554,
+        "pipeline_ms": 3333.793,
+        "inference_ms": 3153.476,
+        "text_ms": 180.317,
+        "queue_ms": 1161.496,
+        "png_ms": 267.11,
+        "response_ms_from_submit": 4674.50744000962
+      },
+      {
+        "case": "mugs",
+        "seed": 48,
+        "status": "ok",
+        "http_ms": 5004.502190000494,
+        "pipeline_ms": 3099.032,
+        "inference_ms": 2972.203,
+        "text_ms": 126.829,
+        "queue_ms": 1713.028,
+        "png_ms": 286.286,
+        "response_ms_from_submit": 5061.300949993893
+      },
+      {
+        "case": "shapes",
+        "seed": 49,
+        "status": "ok",
+        "http_ms": 5571.873389999382,
+        "pipeline_ms": 3233.139,
+        "inference_ms": 3140.088,
+        "text_ms": 93.051,
+        "queue_ms": 2102.507,
+        "png_ms": 299.619,
+        "response_ms_from_submit": 5627.93691000843
+      },
+      {
+        "case": "desk",
+        "seed": 50,
+        "status": "ok",
+        "http_ms": 6076.845839997986,
+        "pipeline_ms": 3260.733,
+        "inference_ms": 3129.106,
+        "text_ms": 131.627,
+        "queue_ms": 2633.19,
+        "png_ms": 279.656,
+        "response_ms_from_submit": 6152.119470003527
+      },
+      {
+        "case": "tea",
+        "seed": 103,
+        "status": "ok",
+        "http_ms": 6585.424630000489,
+        "pipeline_ms": 3285.874,
+        "inference_ms": 3145.408,
+        "text_ms": 140.466,
+        "queue_ms": 3137.649,
+        "png_ms": 270.248,
+        "response_ms_from_submit": 6651.180139990174
+      },
+      {
+        "case": "books",
+        "seed": 104,
+        "status": "ok",
+        "http_ms": 6746.034869996947,
+        "pipeline_ms": 2974.625,
+        "inference_ms": 2828.145,
+        "text_ms": 146.48,
+        "queue_ms": 3618.611,
+        "png_ms": 270.365,
+        "response_ms_from_submit": 6821.779480000259
+      },
+      {
+        "case": "cafe",
+        "seed": 105,
+        "status": "ok",
+        "http_ms": 7227.261519990861,
+        "pipeline_ms": 3180.123,
+        "inference_ms": 3027.474,
+        "text_ms": 152.649,
+        "queue_ms": 3863.817,
+        "png_ms": 297.936,
+        "response_ms_from_submit": 7301.3176300009945
+      },
+      {
+        "case": "menu",
+        "seed": 106,
+        "status": "ok",
+        "http_ms": 7380.640930001391,
+        "pipeline_ms": 3045.047,
+        "inference_ms": 2888.962,
+        "text_ms": 156.085,
+        "queue_ms": 4203.843,
+        "png_ms": 262.782,
+        "response_ms_from_submit": 7438.927950002835
+      },
+      {
+        "case": "fruit",
+        "seed": 107,
+        "status": "ok",
+        "http_ms": 7911.680539997178,
+        "pipeline_ms": 3223.998,
+        "inference_ms": 3129.245,
+        "text_ms": 94.753,
+        "queue_ms": 4485.488,
+        "png_ms": 267.784,
+        "response_ms_from_submit": 7975.408529993729
+      },
+      {
+        "case": "mugs",
+        "seed": 108,
+        "status": "ok",
+        "http_ms": 8324.95333001134,
+        "pipeline_ms": 3158.8269999999998,
+        "inference_ms": 2992.716,
+        "text_ms": 166.111,
+        "queue_ms": 5038.706,
+        "png_ms": 266.584,
+        "response_ms_from_submit": 8381.802859992604
+      },
+      {
+        "case": "shapes",
+        "seed": 109,
+        "status": "ok",
+        "http_ms": 8891.273290006211,
+        "pipeline_ms": 3259.322,
+        "inference_ms": 3088.596,
+        "text_ms": 170.726,
+        "queue_ms": 5456.289,
+        "png_ms": 310.55,
+        "response_ms_from_submit": 8951.18885001284
+      },
+      {
+        "case": "desk",
+        "seed": 110,
+        "status": "ok",
+        "http_ms": 9465.798880002694,
+        "pipeline_ms": 3324.919,
+        "inference_ms": 3164.542,
+        "text_ms": 160.377,
+        "queue_ms": 5987.359,
+        "png_ms": 281.389,
+        "response_ms_from_submit": 9546.180089993868
+      },
+      {
+        "case": "tea",
+        "seed": 203,
+        "status": "ok",
+        "http_ms": 9906.829219995416,
+        "pipeline_ms": 3259.0060000000003,
+        "inference_ms": 3096.945,
+        "text_ms": 162.061,
+        "queue_ms": 6519.016,
+        "png_ms": 268.244,
+        "response_ms_from_submit": 9969.653320004
+      },
+      {
+        "case": "books",
+        "seed": 204,
+        "status": "ok",
+        "http_ms": 10162.143900000956,
+        "pipeline_ms": 3002.896,
+        "inference_ms": 2833.433,
+        "text_ms": 169.463,
+        "queue_ms": 7035.802,
+        "png_ms": 265.478,
+        "response_ms_from_submit": 10229.820210006437
+      },
+      {
+        "case": "cafe",
+        "seed": 205,
+        "status": "ok",
+        "http_ms": 10501.917900008266,
+        "pipeline_ms": 3018.104,
+        "inference_ms": 2895.888,
+        "text_ms": 122.216,
+        "queue_ms": 7299.509,
+        "png_ms": 267.434,
+        "response_ms_from_submit": 10586.793630005559
+      },
+      {
+        "case": "menu",
+        "seed": 206,
+        "status": "ok",
+        "http_ms": 10707.723049999913,
+        "pipeline_ms": 2965.199,
+        "inference_ms": 2797.482,
+        "text_ms": 167.717,
+        "queue_ms": 7625.547,
+        "png_ms": 261.659,
+        "response_ms_from_submit": 10757.651039995835
+      },
+      {
+        "case": "fruit",
+        "seed": 207,
+        "status": "ok",
+        "http_ms": 11245.1672800089,
+        "pipeline_ms": 3275.142,
+        "inference_ms": 3116.75,
+        "text_ms": 158.392,
+        "queue_ms": 7837.114,
+        "png_ms": 264.211,
+        "response_ms_from_submit": 11308.212279996951
+      },
+      {
+        "case": "mugs",
+        "seed": 208,
+        "status": "ok",
+        "http_ms": 11643.49549000326,
+        "pipeline_ms": 3152.167,
+        "inference_ms": 2983.076,
+        "text_ms": 169.091,
+        "queue_ms": 8383.301,
+        "png_ms": 256.502,
+        "response_ms_from_submit": 11695.025460008765
+      },
+      {
+        "case": "shapes",
+        "seed": 209,
+        "status": "ok",
+        "http_ms": 12142.738859998644,
+        "pipeline_ms": 3240.045,
+        "inference_ms": 3073.834,
+        "text_ms": 166.211,
+        "queue_ms": 8767.59,
+        "png_ms": 278.283,
+        "response_ms_from_submit": 12194.1525000002
+      },
+      {
+        "case": "desk",
+        "seed": 210,
+        "status": "ok",
+        "http_ms": 12645.010070002172,
+        "pipeline_ms": 3166.581,
+        "inference_ms": 3072.837,
+        "text_ms": 93.744,
+        "queue_ms": 9284.247,
+        "png_ms": 262.955,
+        "response_ms_from_submit": 12710.728709993418
+      },
+      {
+        "case": "tea",
+        "seed": 43,
+        "status": "ok",
+        "http_ms": 13142.75173000351,
+        "pipeline_ms": 3154.021,
+        "inference_ms": 3067.32,
+        "text_ms": 86.701,
+        "queue_ms": 9779.799,
+        "png_ms": 270.835,
+        "response_ms_from_submit": 13205.350780001027
+      },
+      {
+        "case": "books",
+        "seed": 44,
+        "status": "ok",
+        "http_ms": 13351.923420006642,
+        "pipeline_ms": 2961.6800000000003,
+        "inference_ms": 2800.958,
+        "text_ms": 160.722,
+        "queue_ms": 10249.211,
+        "png_ms": 273.155,
+        "response_ms_from_submit": 13413.426169994636
+      },
+      {
+        "case": "cafe",
+        "seed": 45,
+        "status": "ok",
+        "http_ms": 13659.385360006127,
+        "pipeline_ms": 3038.72,
+        "inference_ms": 2876.269,
+        "text_ms": 162.451,
+        "queue_ms": 10485.34,
+        "png_ms": 267.298,
+        "response_ms_from_submit": 13731.75457000616
+      },
+      {
+        "case": "menu",
+        "seed": 46,
+        "status": "ok",
+        "http_ms": 13870.146270011901,
+        "pipeline_ms": 2955.831,
+        "inference_ms": 2789.163,
+        "text_ms": 166.668,
+        "queue_ms": 10808.613,
+        "png_ms": 251.628,
+        "response_ms_from_submit": 13921.461940000881
+      },
+      {
+        "case": "fruit",
+        "seed": 47,
+        "status": "ok",
+        "http_ms": 14429.02313999366,
+        "pipeline_ms": 3251.1389999999997,
+        "inference_ms": 3100.372,
+        "text_ms": 150.767,
+        "queue_ms": 11045.541,
+        "png_ms": 259.489,
+        "response_ms_from_submit": 14489.203910008655
+      },
+      {
+        "case": "mugs",
+        "seed": 48,
+        "status": "ok",
+        "http_ms": 14778.278389989282,
+        "pipeline_ms": 3000.279,
+        "inference_ms": 2906.875,
+        "text_ms": 93.404,
+        "queue_ms": 11587.529,
+        "png_ms": 263.219,
+        "response_ms_from_submit": 14831.337590003386
+      },
+      {
+        "case": "shapes",
+        "seed": 49,
+        "status": "ok",
+        "http_ms": 15296.79636999208,
+        "pipeline_ms": 3215.799,
+        "inference_ms": 3060.498,
+        "text_ms": 155.301,
+        "queue_ms": 11947.618,
+        "png_ms": 270.009,
+        "response_ms_from_submit": 15345.589159987867
+      },
+      {
+        "case": "desk",
+        "seed": 50,
+        "status": "ok",
+        "http_ms": 15792.001390000223,
+        "pipeline_ms": 3209.573,
+        "inference_ms": 3042.806,
+        "text_ms": 166.767,
+        "queue_ms": 12456.201,
+        "png_ms": 266.322,
+        "response_ms_from_submit": 15860.885449990747
+      },
+      {
+        "case": "tea",
+        "seed": 103,
+        "status": "ok",
+        "http_ms": 16293.950680003036,
+        "pipeline_ms": 3177.1549999999997,
+        "inference_ms": 3010.857,
+        "text_ms": 166.298,
+        "queue_ms": 12950.504,
+        "png_ms": 296.426,
+        "response_ms_from_submit": 16356.260220010881
+      },
+      {
+        "case": "books",
+        "seed": 104,
+        "status": "ok",
+        "http_ms": 16540.52079000394,
+        "pipeline_ms": 2992.946,
+        "inference_ms": 2830.024,
+        "text_ms": 162.922,
+        "queue_ms": 13415.617,
+        "png_ms": 268.953,
+        "response_ms_from_submit": 16608.829689997947
+      },
+      {
+        "case": "cafe",
+        "seed": 105,
+        "status": "ok",
+        "http_ms": 16859.67298000469,
+        "pipeline_ms": 3036.075,
+        "inference_ms": 2879.486,
+        "text_ms": 156.589,
+        "queue_ms": 13680.083,
+        "png_ms": 267.68,
+        "response_ms_from_submit": 16933.070259998203
+      },
+      {
+        "case": "menu",
+        "seed": 106,
+        "status": "ok",
+        "http_ms": 17182.290509997983,
+        "pipeline_ms": 3034.521,
+        "inference_ms": 2913.103,
+        "text_ms": 121.418,
+        "queue_ms": 13986.682,
+        "png_ms": 258.958,
+        "response_ms_from_submit": 17235.359359998256
+      },
+      {
+        "case": "fruit",
+        "seed": 107,
+        "status": "ok",
+        "http_ms": 17750.344580010278,
+        "pipeline_ms": 3254.349,
+        "inference_ms": 3160.768,
+        "text_ms": 93.581,
+        "queue_ms": 14256.143,
+        "png_ms": 296.829,
+        "response_ms_from_submit": 17809.0832799935
+      },
+      {
+        "case": "mugs",
+        "seed": 108,
+        "status": "ok",
+        "http_ms": 18092.37421999569,
+        "pipeline_ms": 3152.992,
+        "inference_ms": 3003.549,
+        "text_ms": 149.443,
+        "queue_ms": 14797.413,
+        "png_ms": 264.343,
+        "response_ms_from_submit": 18150.08714000578
+      },
+      {
+        "case": "shapes",
+        "seed": 109,
+        "status": "ok",
+        "http_ms": 18667.777050010045,
+        "pipeline_ms": 3314.4320000000002,
+        "inference_ms": 3162.302,
+        "text_ms": 152.13,
+        "queue_ms": 15203.633,
+        "png_ms": 274.798,
+        "response_ms_from_submit": 18724.469620006857
+      },
+      {
+        "case": "desk",
+        "seed": 110,
+        "status": "ok",
+        "http_ms": 19166.40835000726,
+        "pipeline_ms": 3246.846,
+        "inference_ms": 3092.714,
+        "text_ms": 154.132,
+        "queue_ms": 15729.379,
+        "png_ms": 299.218,
+        "response_ms_from_submit": 19250.60131000646
+      },
+      {
+        "case": "tea",
+        "seed": 203,
+        "status": "ok",
+        "http_ms": 19640.490609992412,
+        "pipeline_ms": 3268.51,
+        "inference_ms": 3098.427,
+        "text_ms": 170.083,
+        "queue_ms": 16245.382,
+        "png_ms": 273.362,
+        "response_ms_from_submit": 19707.89777999744
+      },
+      {
+        "case": "books",
+        "seed": 204,
+        "status": "ok",
+        "http_ms": 20027.28283999022,
+        "pipeline_ms": 3029.835,
+        "inference_ms": 2935.696,
+        "text_ms": 94.139,
+        "queue_ms": 16737.532,
+        "png_ms": 308.228,
+        "response_ms_from_submit": 20111.23690000386
+      },
+      {
+        "case": "cafe",
+        "seed": 205,
+        "status": "ok",
+        "http_ms": 20272.389209989342,
+        "pipeline_ms": 3031.866,
+        "inference_ms": 2919.607,
+        "text_ms": 112.259,
+        "queue_ms": 16989.887,
+        "png_ms": 316.792,
+        "response_ms_from_submit": 20344.43413000554
+      },
+      {
+        "case": "menu",
+        "seed": 206,
+        "status": "ok",
+        "http_ms": 20529.645269998582,
+        "pipeline_ms": 3099.381,
+        "inference_ms": 2909.613,
+        "text_ms": 189.768,
+        "queue_ms": 17336.408,
+        "png_ms": 260.839,
+        "response_ms_from_submit": 20583.08415999636
+      },
+      {
+        "case": "fruit",
+        "seed": 207,
+        "status": "ok",
+        "http_ms": 21041.23098999844,
+        "pipeline_ms": 3286.152,
+        "inference_ms": 3138.258,
+        "text_ms": 147.894,
+        "queue_ms": 17606.326,
+        "png_ms": 267.717,
+        "response_ms_from_submit": 21108.759009992355
+      },
+      {
+        "case": "mugs",
+        "seed": 208,
+        "status": "ok",
+        "http_ms": 21438.127159999567,
+        "pipeline_ms": 3132.881,
+        "inference_ms": 2978.574,
+        "text_ms": 154.307,
+        "queue_ms": 18175.294,
+        "png_ms": 260.58,
+        "response_ms_from_submit": 21501.30681999144
+      },
+      {
+        "case": "shapes",
+        "seed": 209,
+        "status": "ok",
+        "http_ms": 21979.064350001863,
+        "pipeline_ms": 3249.851,
+        "inference_ms": 3108.145,
+        "text_ms": 141.706,
+        "queue_ms": 18575.272,
+        "png_ms": 272.098,
+        "response_ms_from_submit": 22060.803879998275
+      },
+      {
+        "case": "desk",
+        "seed": 210,
+        "status": "ok",
+        "http_ms": 22504.61110001197,
+        "pipeline_ms": 3199.832,
+        "inference_ms": 3101.225,
+        "text_ms": 98.607,
+        "queue_ms": 19107.546,
+        "png_ms": 263.264,
+        "response_ms_from_submit": 22585.12533000612
+      },
+      {
+        "case": "tea",
+        "seed": 43,
+        "status": "ok",
+        "http_ms": 23028.26664999884,
+        "pipeline_ms": 3209.489,
+        "inference_ms": 3048.646,
+        "text_ms": 160.843,
+        "queue_ms": 19654.755,
+        "png_ms": 286.471,
+        "response_ms_from_submit": 23106.947030013544
+      },
+      {
+        "case": "books",
+        "seed": 44,
+        "status": "ok",
+        "http_ms": 23262.91768999363,
+        "pipeline_ms": 3000.362,
+        "inference_ms": 2824.784,
+        "text_ms": 175.578,
+        "queue_ms": 20138.952,
+        "png_ms": 268.179,
+        "response_ms_from_submit": 23329.898709998815
+      },
+      {
+        "case": "cafe",
+        "seed": 45,
+        "status": "ok",
+        "http_ms": 23616.850439997506,
+        "pipeline_ms": 3077.2329999999997,
+        "inference_ms": 2918.399,
+        "text_ms": 158.834,
+        "queue_ms": 20384.898,
+        "png_ms": 279.925,
+        "response_ms_from_submit": 23693.8049300079
+      },
+      {
+        "case": "menu",
+        "seed": 46,
+        "status": "ok",
+        "http_ms": 23840.39629000472,
+        "pipeline_ms": 3009.9900000000002,
+        "inference_ms": 2836.039,
+        "text_ms": 173.951,
+        "queue_ms": 20705.767,
+        "png_ms": 258.797,
+        "response_ms_from_submit": 23898.483829994802
+      },
+      {
+        "case": "fruit",
+        "seed": 47,
+        "status": "ok",
+        "http_ms": 24375.423630001023,
+        "pipeline_ms": 3289.326,
+        "inference_ms": 3106.725,
+        "text_ms": 182.601,
+        "queue_ms": 20943.322,
+        "png_ms": 292.984,
+        "response_ms_from_submit": 24443.143609998515
+      },
+      {
+        "case": "mugs",
+        "seed": 48,
+        "status": "ok",
+        "http_ms": 24686.257670007762,
+        "pipeline_ms": 3056.2380000000003,
+        "inference_ms": 2922.697,
+        "text_ms": 133.541,
+        "queue_ms": 21470.919,
+        "png_ms": 270.689,
+        "response_ms_from_submit": 24742.06994000997
+      },
+      {
+        "case": "shapes",
+        "seed": 49,
+        "status": "ok",
+        "http_ms": 25201.752439999836,
+        "pipeline_ms": 3225.712,
+        "inference_ms": 3071.533,
+        "text_ms": 154.179,
+        "queue_ms": 21828.305,
+        "png_ms": 276.181,
+        "response_ms_from_submit": 25257.23612999718
+      },
+      {
+        "case": "desk",
+        "seed": 50,
+        "status": "ok",
+        "http_ms": 25678.93169001036,
+        "pipeline_ms": 3192.911,
+        "inference_ms": 3060.498,
+        "text_ms": 132.413,
+        "queue_ms": 22324.671,
+        "png_ms": 266.858,
+        "response_ms_from_submit": 25757.30559999647
+      },
+      {
+        "case": "tea",
+        "seed": 103,
+        "status": "ok",
+        "http_ms": 26142.304610009887,
+        "pipeline_ms": 3196.9590000000003,
+        "inference_ms": 3045.434,
+        "text_ms": 151.525,
+        "queue_ms": 22802.747,
+        "png_ms": 268.187,
+        "response_ms_from_submit": 26205.75899000687
+      },
+      {
+        "case": "books",
+        "seed": 104,
+        "status": "ok",
+        "http_ms": 26317.170730006183,
+        "pipeline_ms": 2939.4230000000002,
+        "inference_ms": 2772.842,
+        "text_ms": 166.581,
+        "queue_ms": 23243.908,
+        "png_ms": 264.399,
+        "response_ms_from_submit": 26379.9029399961
+      },
+      {
+        "case": "cafe",
+        "seed": 105,
+        "status": "ok",
+        "http_ms": 26627.192839994677,
+        "pipeline_ms": 2959.218,
+        "inference_ms": 2860.044,
+        "text_ms": 99.174,
+        "queue_ms": 23460.533,
+        "png_ms": 268.47,
+        "response_ms_from_submit": 26705.698019999545
+      },
+      {
+        "case": "menu",
+        "seed": 106,
+        "status": "ok",
+        "http_ms": 26733.755230001407,
+        "pipeline_ms": 2870.916,
+        "inference_ms": 2709.197,
+        "text_ms": 161.719,
+        "queue_ms": 23751.209,
+        "png_ms": 252.524,
+        "response_ms_from_submit": 26783.566619997146
+      }
+    ]
+  },
+  "archived_lightning_paired": {
+    "offered_images_per_minute": 30,
+    "summary": {
+      "scheduled": 24,
+      "seconds_including_drain": 58.287087680000695,
+      "outcomes": {
+        "ok": 24
+      },
+      "successful_images_per_minute": 24.705300218560907,
+      "http_ms": {
+        "p50": 7319.529774998955,
+        "p95": 11718.938439997146
+      },
+      "queue_ms": {
+        "p50": 4093.9975,
+        "p95": 8277.989
+      },
+      "pipeline_ms": {
+        "p50": 3136.2780000000002,
+        "p95": 3271.997
+      },
+      "png_ms": {
+        "p50": 270.72749999999996,
+        "p95": 291.918
+      },
+      "response_ms_from_submit": {
+        "p50": 7377.260909997858,
+        "p95": 11778.077929993742
+      }
+    },
+    "samples": [
+      {
+        "case": "tea",
+        "seed": 43,
+        "status": "ok",
+        "http_ms": 3115.486519993283,
+        "pipeline_ms": 2817.605,
+        "inference_ms": 2732.84,
+        "text_ms": 84.765,
+        "queue_ms": 0.94,
+        "png_ms": 272.302,
+        "file": "tea-43.png",
+        "response_ms_from_submit": 3179.037560010329
+      },
+      {
+        "case": "books",
+        "seed": 44,
+        "status": "ok",
+        "http_ms": 3367.5502600090113,
+        "pipeline_ms": 3009.848,
+        "inference_ms": 2844.942,
+        "text_ms": 164.906,
+        "queue_ms": 228.355,
+        "png_ms": 269.95,
+        "file": "books-44.png",
+        "response_ms_from_submit": 3431.5433299925644
+      },
+      {
+        "case": "cafe",
+        "seed": 45,
+        "status": "ok",
+        "http_ms": 3691.8562299979385,
+        "pipeline_ms": 3088.536,
+        "inference_ms": 2906.06,
+        "text_ms": 182.476,
+        "queue_ms": 477.815,
+        "png_ms": 271.089,
+        "file": "cafe-45.png",
+        "response_ms_from_submit": 3776.0779800009914
+      },
+      {
+        "case": "menu",
+        "seed": 46,
+        "status": "ok",
+        "http_ms": 3925.528370004031,
+        "pipeline_ms": 3019.548,
+        "inference_ms": 2843.767,
+        "text_ms": 175.781,
+        "queue_ms": 802.653,
+        "png_ms": 257.576,
+        "file": "menu-46.png",
+        "response_ms_from_submit": 3979.4154400005937
+      },
+      {
+        "case": "fruit",
+        "seed": 47,
+        "status": "ok",
+        "http_ms": 4432.394120012759,
+        "pipeline_ms": 3243.238,
+        "inference_ms": 3092.698,
+        "text_ms": 150.54,
+        "queue_ms": 1045.638,
+        "png_ms": 266.755,
+        "file": "fruit-47.png",
+        "response_ms_from_submit": 4492.332549998537
+      },
+      {
+        "case": "mugs",
+        "seed": 48,
+        "status": "ok",
+        "http_ms": 4895.887899998343,
+        "pipeline_ms": 3180.492,
+        "inference_ms": 3027.75,
+        "text_ms": 152.742,
+        "queue_ms": 1580.603,
+        "png_ms": 265.298,
+        "file": "mugs-48.png",
+        "response_ms_from_submit": 4950.660330010578
+      },
+      {
+        "case": "shapes",
+        "seed": 49,
+        "status": "ok",
+        "http_ms": 5341.031110001495,
+        "pipeline_ms": 3229.3990000000003,
+        "inference_ms": 3098.206,
+        "text_ms": 131.193,
+        "queue_ms": 1944.651,
+        "png_ms": 274.131,
+        "file": "shapes-49.png",
+        "response_ms_from_submit": 5402.463660007925
+      },
+      {
+        "case": "desk",
+        "seed": 50,
+        "status": "ok",
+        "http_ms": 5849.554939995869,
+        "pipeline_ms": 3196.356,
+        "inference_ms": 3101.536,
+        "text_ms": 94.82,
+        "queue_ms": 2456.496,
+        "png_ms": 263.206,
+        "file": "desk-50.png",
+        "response_ms_from_submit": 5927.826700004516
+      },
+      {
+        "case": "tea",
+        "seed": 103,
+        "status": "ok",
+        "http_ms": 6273.68271999876,
+        "pipeline_ms": 3181.206,
+        "inference_ms": 3020.406,
+        "text_ms": 160.8,
+        "queue_ms": 2961.129,
+        "png_ms": 269.462,
+        "file": "tea-103.png",
+        "response_ms_from_submit": 6334.868070000084
+      },
+      {
+        "case": "books",
+        "seed": 104,
+        "status": "ok",
+        "http_ms": 6546.159270001226,
+        "pipeline_ms": 2977.364,
+        "inference_ms": 2809.947,
+        "text_ms": 167.417,
+        "queue_ms": 3435.549,
+        "png_ms": 273.893,
+        "file": "books-104.png",
+        "response_ms_from_submit": 6610.909549999633
+      },
+      {
+        "case": "cafe",
+        "seed": 105,
+        "status": "ok",
+        "http_ms": 6835.886369997752,
+        "pipeline_ms": 3031.855,
+        "inference_ms": 2866.717,
+        "text_ms": 165.138,
+        "queue_ms": 3680.609,
+        "png_ms": 261.903,
+        "file": "cafe-105.png",
+        "response_ms_from_submit": 6907.072810005047
+      },
+      {
+        "case": "menu",
+        "seed": 106,
+        "status": "ok",
+        "http_ms": 7044.982559993514,
+        "pipeline_ms": 2981.6000000000004,
+        "inference_ms": 2801.003,
+        "text_ms": 180.597,
+        "queue_ms": 3969.125,
+        "png_ms": 254.84,
+        "file": "menu-106.png",
+        "response_ms_from_submit": 7097.101909996127
+      },
+      {
+        "case": "fruit",
+        "seed": 107,
+        "status": "ok",
+        "http_ms": 7594.076990004396,
+        "pipeline_ms": 3169.7450000000003,
+        "inference_ms": 3084.53,
+        "text_ms": 85.215,
+        "queue_ms": 4218.87,
+        "png_ms": 265.669,
+        "file": "fruit-107.png",
+        "response_ms_from_submit": 7657.419909999589
+      },
+      {
+        "case": "mugs",
+        "seed": 108,
+        "status": "ok",
+        "http_ms": 8009.484119989793,
+        "pipeline_ms": 3066.201,
+        "inference_ms": 2965.366,
+        "text_ms": 100.835,
+        "queue_ms": 4755.863,
+        "png_ms": 265.159,
+        "file": "mugs-108.png",
+        "response_ms_from_submit": 8064.182089990936
+      },
+      {
+        "case": "shapes",
+        "seed": 109,
+        "status": "ok",
+        "http_ms": 8501.262699996005,
+        "pipeline_ms": 3248.284,
+        "inference_ms": 3077.779,
+        "text_ms": 170.505,
+        "queue_ms": 5130.756,
+        "png_ms": 272.28,
+        "file": "shapes-109.png",
+        "response_ms_from_submit": 8554.482940002345
+      },
+      {
+        "case": "desk",
+        "seed": 110,
+        "status": "ok",
+        "http_ms": 9013.5306900047,
+        "pipeline_ms": 3237.736,
+        "inference_ms": 3085.339,
+        "text_ms": 152.397,
+        "queue_ms": 5627.17,
+        "png_ms": 271.86,
+        "file": "desk-110.png",
+        "response_ms_from_submit": 9083.117169997422
+      },
+      {
+        "case": "tea",
+        "seed": 203,
+        "status": "ok",
+        "http_ms": 9464.848579998943,
+        "pipeline_ms": 3194.326,
+        "inference_ms": 3046.158,
+        "text_ms": 148.168,
+        "queue_ms": 6126.402,
+        "png_ms": 270.366,
+        "file": "tea-203.png",
+        "response_ms_from_submit": 9528.649699990638
+      },
+      {
+        "case": "books",
+        "seed": 204,
+        "status": "ok",
+        "http_ms": 9704.062820004765,
+        "pipeline_ms": 2973.208,
+        "inference_ms": 2821.039,
+        "text_ms": 152.169,
+        "queue_ms": 6582.14,
+        "png_ms": 272.109,
+        "file": "books-204.png",
+        "response_ms_from_submit": 9770.48704000481
+      },
+      {
+        "case": "cafe",
+        "seed": 205,
+        "status": "ok",
+        "http_ms": 10032.402869997895,
+        "pipeline_ms": 3006.6029999999996,
+        "inference_ms": 2911.778,
+        "text_ms": 94.825,
+        "queue_ms": 6820.306,
+        "png_ms": 271.478,
+        "file": "cafe-205.png",
+        "response_ms_from_submit": 10102.922840000247
+      },
+      {
+        "case": "menu",
+        "seed": 206,
+        "status": "ok",
+        "http_ms": 10251.361710004858,
+        "pipeline_ms": 2971.663,
+        "inference_ms": 2826.435,
+        "text_ms": 145.228,
+        "queue_ms": 7145.153,
+        "png_ms": 255.545,
+        "file": "menu-206.png",
+        "response_ms_from_submit": 10303.890930008492
+      },
+      {
+        "case": "fruit",
+        "seed": 207,
+        "status": "ok",
+        "http_ms": 10856.897830002708,
+        "pipeline_ms": 3250.8419999999996,
+        "inference_ms": 3110.64,
+        "text_ms": 140.202,
+        "queue_ms": 7401.404,
+        "png_ms": 305.641,
+        "file": "fruit-207.png",
+        "response_ms_from_submit": 10926.215319996118
+      },
+      {
+        "case": "mugs",
+        "seed": 208,
+        "status": "ok",
+        "http_ms": 11152.068320006947,
+        "pipeline_ms": 3102.8109999999997,
+        "inference_ms": 2938.417,
+        "text_ms": 164.394,
+        "queue_ms": 7908.11,
+        "png_ms": 279.048,
+        "file": "mugs-208.png",
+        "response_ms_from_submit": 11209.146709996276
+      },
+      {
+        "case": "shapes",
+        "seed": 209,
+        "status": "ok",
+        "http_ms": 11718.938439997146,
+        "pipeline_ms": 3271.997,
+        "inference_ms": 3113.06,
+        "text_ms": 158.937,
+        "queue_ms": 8277.989,
+        "png_ms": 291.918,
+        "file": "shapes-209.png",
+        "response_ms_from_submit": 11778.077929993742
+      },
+      {
+        "case": "desk",
+        "seed": 210,
+        "status": "ok",
+        "http_ms": 12195.531609992031,
+        "pipeline_ms": 3275.66,
+        "inference_ms": 3105.937,
+        "text_ms": 169.723,
+        "queue_ms": 8765.144,
+        "png_ms": 273.568,
+        "file": "desk-210.png",
+        "response_ms_from_submit": 12281.348399992567
+      }
+    ]
+  }
+}

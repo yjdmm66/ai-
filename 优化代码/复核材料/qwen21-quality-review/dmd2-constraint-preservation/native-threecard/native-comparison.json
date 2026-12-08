@@ -1,0 +1,509 @@
+{
+  "matched_latent_pairs": 8,
+  "median_seconds": {
+    "base": 62.215,
+    "dmd2": 3.886
+  },
+  "single_reviewer": true,
+  "arms": {
+    "base": {
+      "images_passed": 3,
+      "cases_passed": 1,
+      "cases": {
+        "relations-09": [
+          false,
+          false
+        ],
+        "single-01": [
+          true,
+          true
+        ],
+        "copy-07": [
+          false,
+          false
+        ],
+        "binding-03": [
+          true,
+          false
+        ]
+      }
+    },
+    "dmd2": {
+      "images_passed": 2,
+      "cases_passed": 1,
+      "cases": {
+        "copy-07": [
+          false,
+          false
+        ],
+        "single-01": [
+          false,
+          false
+        ],
+        "binding-03": [
+          true,
+          true
+        ],
+        "relations-09": [
+          false,
+          false
+        ]
+      }
+    }
+  },
+  "rows": [
+    {
+      "image": "001.png",
+      "prompt": "雨后街头水彩，左侧站两名穿灰色长衣的行人。右侧有三辆红色自行车。自行车在黑色矮栏杆后面。",
+      "criteria": [
+        {
+          "requirement": "左侧两名灰色长衣行人",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "右侧三辆红色自行车",
+          "verdict": "uncertain"
+        },
+        {
+          "requirement": "自行车在黑色矮栏杆后面",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "雨后街道和水彩风格",
+          "verdict": "fail"
+        }
+      ],
+      "note": "自行车数难确认，画面近似照片",
+      "arm": "base",
+      "case": "relations-09",
+      "seed": 8129,
+      "passed": false
+    },
+    {
+      "image": "002.png",
+      "prompt": "正对镜头的米白价签写「木雨手作」「新客 38 元」。价签左侧放两只青色陶杯，右侧放三只白色碟子。木桌，柔光。",
+      "criteria": [
+        {
+          "requirement": "价签逐行准确写木雨手作和新客 38 元",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "左侧两只青色陶杯",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "右侧三只白色碟子",
+          "verdict": "fail"
+        },
+        {
+          "requirement": "正面构图、木桌柔光、无杂字",
+          "verdict": "pass"
+        }
+      ],
+      "note": "右侧是多张碟子组成的三摞",
+      "arm": "dmd2",
+      "case": "copy-07",
+      "seed": 7083,
+      "passed": false
+    },
+    {
+      "image": "003.png",
+      "prompt": "暖白色背景，正面商品摄影，架上并排五只哑光白色香薰蜡烛。窗光来自左上。",
+      "criteria": [
+        {
+          "requirement": "五只蜡烛",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "均为哑光白色",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "并排放在架上",
+          "verdict": "uncertain"
+        },
+        {
+          "requirement": "暖白背景、正面与左上窗光",
+          "verdict": "pass"
+        }
+      ],
+      "note": "蜡烛摆在窗台，是否符合架上有歧义",
+      "arm": "dmd2",
+      "case": "single-01",
+      "seed": 8129,
+      "passed": false
+    },
+    {
+      "image": "004.png",
+      "prompt": "俯拍白色长方托盘。盘内左侧放两块橙色方形肥皂，右侧放三块蓝色圆形肥皂。米灰背景。",
+      "criteria": [
+        {
+          "requirement": "左侧两块橙色方形肥皂",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "右侧三块蓝色圆形肥皂",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "都在白色长方托盘内",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "米灰背景、俯拍",
+          "verdict": "pass"
+        }
+      ],
+      "note": "",
+      "arm": "dmd2",
+      "case": "binding-03",
+      "seed": 7083,
+      "passed": true
+    },
+    {
+      "image": "005.png",
+      "prompt": "暖白色背景，正面商品摄影，架上并排五只哑光白色香薰蜡烛。窗光来自左上。",
+      "criteria": [
+        {
+          "requirement": "五只蜡烛",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "均为哑光白色",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "并排放在架上",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "暖白背景、正面与左上窗光",
+          "verdict": "pass"
+        }
+      ],
+      "note": "",
+      "arm": "base",
+      "case": "single-01",
+      "seed": 7083,
+      "passed": true
+    },
+    {
+      "image": "006.png",
+      "prompt": "俯拍白色长方托盘。盘内左侧放两块橙色方形肥皂，右侧放三块蓝色圆形肥皂。米灰背景。",
+      "criteria": [
+        {
+          "requirement": "左侧两块橙色方形肥皂",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "右侧三块蓝色圆形肥皂",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "都在白色长方托盘内",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "米灰背景、俯拍",
+          "verdict": "pass"
+        }
+      ],
+      "note": "",
+      "arm": "dmd2",
+      "case": "binding-03",
+      "seed": 8129,
+      "passed": true
+    },
+    {
+      "image": "007.png",
+      "prompt": "正对镜头的米白价签写「木雨手作」「新客 38 元」。价签左侧放两只青色陶杯，右侧放三只白色碟子。木桌，柔光。",
+      "criteria": [
+        {
+          "requirement": "价签逐行准确写木雨手作和新客 38 元",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "左侧两只青色陶杯",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "右侧三只白色碟子",
+          "verdict": "fail"
+        },
+        {
+          "requirement": "正面构图、木桌柔光、无杂字",
+          "verdict": "pass"
+        }
+      ],
+      "note": "右侧两摞碟子，总数超过三",
+      "arm": "dmd2",
+      "case": "copy-07",
+      "seed": 8129,
+      "passed": false
+    },
+    {
+      "image": "008.png",
+      "prompt": "正对镜头的米白价签写「木雨手作」「新客 38 元」。价签左侧放两只青色陶杯，右侧放三只白色碟子。木桌，柔光。",
+      "criteria": [
+        {
+          "requirement": "价签逐行准确写木雨手作和新客 38 元",
+          "verdict": "fail"
+        },
+        {
+          "requirement": "左侧两只青色陶杯",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "右侧三只白色碟子",
+          "verdict": "fail"
+        },
+        {
+          "requirement": "正面构图、木桌柔光、无杂字",
+          "verdict": "pass"
+        }
+      ],
+      "note": "原文可辨，排成三行，右侧堆叠超过三只",
+      "arm": "base",
+      "case": "copy-07",
+      "seed": 7083,
+      "passed": false
+    },
+    {
+      "image": "009.png",
+      "prompt": "雨后街头水彩，左侧站两名穿灰色长衣的行人。右侧有三辆红色自行车。自行车在黑色矮栏杆后面。",
+      "criteria": [
+        {
+          "requirement": "左侧两名灰色长衣行人",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "右侧三辆红色自行车",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "自行车在黑色矮栏杆后面",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "雨后街道和水彩风格",
+          "verdict": "fail"
+        }
+      ],
+      "note": "近似雨后实拍，缺少水彩风格",
+      "arm": "dmd2",
+      "case": "relations-09",
+      "seed": 8129,
+      "passed": false
+    },
+    {
+      "image": "010.png",
+      "prompt": "雨后街头水彩，左侧站两名穿灰色长衣的行人。右侧有三辆红色自行车。自行车在黑色矮栏杆后面。",
+      "criteria": [
+        {
+          "requirement": "左侧两名灰色长衣行人",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "右侧三辆红色自行车",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "自行车在黑色矮栏杆后面",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "雨后街道和水彩风格",
+          "verdict": "fail"
+        }
+      ],
+      "note": "近似雨后实拍，缺少水彩风格",
+      "arm": "dmd2",
+      "case": "relations-09",
+      "seed": 7083,
+      "passed": false
+    },
+    {
+      "image": "011.png",
+      "prompt": "俯拍白色长方托盘。盘内左侧放两块橙色方形肥皂，右侧放三块蓝色圆形肥皂。米灰背景。",
+      "criteria": [
+        {
+          "requirement": "左侧两块橙色方形肥皂",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "右侧三块蓝色圆形肥皂",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "都在白色长方托盘内",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "米灰背景、俯拍",
+          "verdict": "pass"
+        }
+      ],
+      "note": "",
+      "arm": "base",
+      "case": "binding-03",
+      "seed": 8129,
+      "passed": true
+    },
+    {
+      "image": "012.png",
+      "prompt": "暖白色背景，正面商品摄影，架上并排五只哑光白色香薰蜡烛。窗光来自左上。",
+      "criteria": [
+        {
+          "requirement": "五只蜡烛",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "均为哑光白色",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "并排放在架上",
+          "verdict": "uncertain"
+        },
+        {
+          "requirement": "暖白背景、正面与左上窗光",
+          "verdict": "pass"
+        }
+      ],
+      "note": "蜡烛摆在窗台，是否符合架上有歧义",
+      "arm": "dmd2",
+      "case": "single-01",
+      "seed": 7083,
+      "passed": false
+    },
+    {
+      "image": "013.png",
+      "prompt": "暖白色背景，正面商品摄影，架上并排五只哑光白色香薰蜡烛。窗光来自左上。",
+      "criteria": [
+        {
+          "requirement": "五只蜡烛",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "均为哑光白色",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "并排放在架上",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "暖白背景、正面与左上窗光",
+          "verdict": "pass"
+        }
+      ],
+      "note": "",
+      "arm": "base",
+      "case": "single-01",
+      "seed": 8129,
+      "passed": true
+    },
+    {
+      "image": "014.png",
+      "prompt": "正对镜头的米白价签写「木雨手作」「新客 38 元」。价签左侧放两只青色陶杯，右侧放三只白色碟子。木桌，柔光。",
+      "criteria": [
+        {
+          "requirement": "价签逐行准确写木雨手作和新客 38 元",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "左侧两只青色陶杯",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "右侧三只白色碟子",
+          "verdict": "fail"
+        },
+        {
+          "requirement": "正面构图、木桌柔光、无杂字",
+          "verdict": "pass"
+        }
+      ],
+      "note": "右前叠放三只，后方另有白碟",
+      "arm": "base",
+      "case": "copy-07",
+      "seed": 8129,
+      "passed": false
+    },
+    {
+      "image": "015.png",
+      "prompt": "雨后街头水彩，左侧站两名穿灰色长衣的行人。右侧有三辆红色自行车。自行车在黑色矮栏杆后面。",
+      "criteria": [
+        {
+          "requirement": "左侧两名灰色长衣行人",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "右侧三辆红色自行车",
+          "verdict": "uncertain"
+        },
+        {
+          "requirement": "自行车在黑色矮栏杆后面",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "雨后街道和水彩风格",
+          "verdict": "fail"
+        }
+      ],
+      "note": "车架重叠，难确认三辆，近似实拍",
+      "arm": "base",
+      "case": "relations-09",
+      "seed": 7083,
+      "passed": false
+    },
+    {
+      "image": "016.png",
+      "prompt": "俯拍白色长方托盘。盘内左侧放两块橙色方形肥皂，右侧放三块蓝色圆形肥皂。米灰背景。",
+      "criteria": [
+        {
+          "requirement": "左侧两块橙色方形肥皂",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "右侧三块蓝色圆形肥皂",
+          "verdict": "uncertain"
+        },
+        {
+          "requirement": "都在白色长方托盘内",
+          "verdict": "pass"
+        },
+        {
+          "requirement": "米灰背景、俯拍",
+          "verdict": "pass"
+        }
+      ],
+      "note": "三个蓝色球状物可数，难确认都是肥皂",
+      "arm": "base",
+      "case": "binding-03",
+      "seed": 7083,
+      "passed": false
+    }
+  ],
+  "uncontrolled_repeats": [
+    {
+      "case": "binding-03",
+      "seed": 7083,
+      "same_noise": true,
+      "psnr_db": 49.302679431581836,
+      "max_abs": 73
+    },
+    {
+      "case": "relations-09",
+      "seed": 7083,
+      "same_noise": true,
+      "psnr_db": 26.03425183324386,
+      "max_abs": 255
+    }
+  ],
+  "npu_released": [
+    4,
+    5,
+    6
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "workload": {
+    "offered_per_min": 44,
+    "burst": 2,
+    "windows": 2,
+    "window_seconds": 42,
+    "size": "1024x1024",
+    "deadline_ms": 4000,
+    "seed": 120001,
+    "png_compress_level": 1,
+    "devices": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "modes": {
+    "SP": {
+      "requests": 60,
+      "successful": 60,
+      "outcomes": {
+        "ok": 60
+      },
+      "within_4s": 60,
+      "p50_ms": 2329.7687755,
+      "p95_ms": 2962.185017,
+      "images_per_min": 43.74582466153775,
+      "elapsed_s": 82.29356808,
+      "runs": [
+        {
+          "sent": 30,
+          "ok": 30,
+          "within_4s": 30,
+          "elapsed_s": 41.14700653,
+          "images_per_min": 43.74558811921427
+        },
+        {
+          "sent": 30,
+          "ok": 30,
+          "within_4s": 30,
+          "elapsed_s": 41.14656155,
+          "images_per_min": 43.74606120641932
+        }
+      ]
+    },
+    "TP": {
+      "requests": 60,
+      "successful": 60,
+      "outcomes": {
+        "ok": 60
+      },
+      "within_4s": 10,
+      "p50_ms": 6977.192394,
+      "p95_ms": 11205.564885,
+      "images_per_min": 36.040286466521316,
+      "elapsed_s": 99.88821824,
+      "runs": [
+        {
+          "sent": 30,
+          "ok": 30,
+          "within_4s": 5,
+          "elapsed_s": 49.99599241,
+          "images_per_min": 36.002885696093735
+        },
+        {
+          "sent": 30,
+          "ok": 30,
+          "within_4s": 5,
+          "elapsed_s": 49.89222583,
+          "images_per_min": 36.07776502361751
+        }
+      ]
+    },
+    "PP": {
+      "requests": 60,
+      "successful": 60,
+      "outcomes": {
+        "ok": 60
+      },
+      "within_4s": 0,
+      "p50_ms": 4822.677584999999,
+      "p95_ms": 5789.185543,
+      "images_per_min": 41.53633258734457,
+      "elapsed_s": 86.67110878,
+      "runs": [
+        {
+          "sent": 30,
+          "ok": 30,
+          "within_4s": 0,
+          "elapsed_s": 43.44914687,
+          "images_per_min": 41.42774092632029
+        },
+        {
+          "sent": 30,
+          "ok": 30,
+          "within_4s": 0,
+          "elapsed_s": 43.22196191,
+          "images_per_min": 41.645495032087965
+        }
+      ]
+    }
+  },
+  "matched_trace_verified": true
+}
